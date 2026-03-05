@@ -1,0 +1,131 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PROMOASKAR | Магазин промокодов</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+  <div class="noise"></div>
+
+  <header class="top card">
+    <div class="brand">
+      <img src="photo_2026-03-05_18-44-16.jpg" alt="Логотип PROMOASKAR" class="logo">
+      <div>
+        <h1>PROMOASKAR</h1>
+        <p class="sub">Маркет промокодов и голды</p>
+      </div>
+    </div>
+    <nav class="menu">
+      <a href="#products">Каталог</a>
+      <a href="#payment">Оплата</a>
+      <a href="#info">Инфо</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero card">
+      <div class="hero-copy">
+        <h2>Пополнение голды в пару кликов</h2>
+        <p>Готовые наборы с быстрым оформлением и поддержкой 24/7.</p>
+        <button class="scroll-btn" data-target="#products">Смотреть товары</button>
+      </div>
+      <div class="hero-stats">
+        <div><b>12 000+</b><span>покупок</span></div>
+        <div><b>4.9/5</b><span>оценка сервиса</span></div>
+        <div><b>~2 мин</b><span>средняя скорость</span></div>
+      </div>
+      <div class="ticker">
+        <span>Пасхалка: 7 кликов по логотипу включают "режим богатства"</span>
+      </div>
+    </section>
+
+    <section class="grid" id="products">
+      <article class="card product">
+        <img src="png-klev-club-hlhk-p-golda-stendoff-2-png-1.png" alt="Голда Standoff 2">
+        <h3>100 голды</h3>
+        <p class="price">50 ₽</p>
+        <button class="buy-btn" data-gold="100" data-price="50">Купить</button>
+      </article>
+      <article class="card product">
+        <img src="png-klev-club-hlhk-p-golda-stendoff-2-png-1.png" alt="Голда Standoff 2">
+        <h3>200 голды</h3>
+        <p class="price">100 ₽</p>
+        <button class="buy-btn" data-gold="200" data-price="100">Купить</button>
+      </article>
+      <article class="card product">
+        <img src="png-klev-club-hlhk-p-golda-stendoff-2-png-1.png" alt="Голда Standoff 2">
+        <h3>500 голды</h3>
+        <p class="price">450 ₽</p>
+        <button class="buy-btn" data-gold="500" data-price="450">Купить</button>
+      </article>
+      <article class="card product">
+        <img src="png-klev-club-hlhk-p-golda-stendoff-2-png-1.png" alt="Голда Standoff 2">
+        <h3>800 голды</h3>
+        <p class="price">650 ₽</p>
+        <button class="buy-btn" data-gold="800" data-price="650">Купить</button>
+      </article>
+      <article class="card product">
+        <img src="png-klev-club-hlhk-p-golda-stendoff-2-png-1.png" alt="Голда Standoff 2">
+        <h3>1000 голды</h3>
+        <p class="price">900 ₽</p>
+        <button class="buy-btn" data-gold="1000" data-price="900">Купить</button>
+      </article>
+      <article class="card product">
+        <img src="png-klev-club-hlhk-p-golda-stendoff-2-png-1.png" alt="Голда Standoff 2">
+        <h3>1200 голды</h3>
+        <p class="price">1000 ₽</p>
+        <button class="buy-btn" data-gold="1200" data-price="1000">Купить</button>
+      </article>
+      <article class="card product free">
+        <img src="png-klev-club-hlhk-p-golda-stendoff-2-png-1.png" alt="Голда Standoff 2">
+        <h3>1000000 голды</h3>
+        <p class="price free-price">Бесплатно</p>
+        <button class="buy-btn prank-btn">Купить</button>
+      </article>
+    </section>
+
+    <section class="card wallet" id="payment">
+      <h3>Оплата криптовалютой</h3>
+      <p>Адрес для перевода:</p>
+      <code id="fakeWallet">0xA8fZ-91Qp__LMN-777-XxT9-VV0pR2-QwE</code>
+      <button id="copyWallet">Скопировать адрес</button>
+    </section>
+
+    <section class="card reviews">
+      <h3>Отзывы</h3>
+      <p>"Взял 500 голды, всё красиво оформлено." - Alex</p>
+      <p>"Удобный дизайн и понятный каталог." - Misha</p>
+    </section>
+
+    <footer class="legal-mini" id="info">
+      <p>Демо-макет интерфейса. Платежи и передача цифровых товаров не осуществляются.</p>
+      <p>Проект не аффилирован с Axlebolt и Standoff 2.</p>
+    </footer>
+  </main>
+
+  <div class="modal" id="payModal" aria-hidden="true">
+    <div class="modal-card">
+      <h3 id="modalTitle">Оформление заказа</h3>
+      <p id="modalText"></p>
+      <p class="modal-note">Сервис работает в демонстрационном режиме, без фактических транзакций.</p>
+      <button id="closeModal">Закрыть</button>
+    </div>
+  </div>
+
+  <div class="modal virus" id="virusModal" aria-hidden="true">
+    <div class="modal-card virus-card">
+      <img src="maxresdefault.jpg" alt="Пранк-экран">
+      <h3>ТЕБЯ ВЗЛОМАЛИ!!!</h3>
+      <p>Это пранк-эффект, устройство в безопасности.</p>
+      <button id="closeVirus">Я выжил</button>
+    </div>
+  </div>
+
+  <audio id="pukSound" src="puk.mp3" preload="auto"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
